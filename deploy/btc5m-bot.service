@@ -1,0 +1,16 @@
+[Unit]
+Description=BTC 5m Polymarket Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/path/to/btc5m-bot-v2
+ExecStart=/path/to/btc5m-bot-v2/.venv/bin/python -m src.main --dry-run
+Restart=on-failure
+RestartSec=5
+EnvironmentFile=/path/to/btc5m-bot-v2/.env
+Environment="TZ=UTC"
+
+[Install]
+WantedBy=multi-user.target

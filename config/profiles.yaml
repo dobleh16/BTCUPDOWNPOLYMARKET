@@ -1,0 +1,23 @@
+conservative:
+  stake_usd: 5.0
+  daily_max_loss_usd: 20.0
+  max_trades_per_day: 10
+  edge_threshold: 0.05
+  consecutive_loss_kill_switch: 4
+  micro_hedge_percent: 0.05
+  hedge_threshold: 0.95
+  max_stale_sec: 15
+  entry_window_seconds_left_target: 120
+  entry_window_tolerance_sec: 30
+
+aggressive:
+  stake_usd: 10.0
+  daily_max_loss_usd: 50.0
+  max_trades_per_day: 20
+  edge_threshold: 0.03
+  consecutive_loss_kill_switch: 6
+  micro_hedge_percent: 0.10
+  hedge_threshold: 0.90
+  max_stale_sec: 10
+  entry_window_seconds_left_target: 120
+  entry_window_tolerance_sec: 30
